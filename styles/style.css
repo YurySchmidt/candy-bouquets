@@ -74,7 +74,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
   min-height: var(--header-height);
 }
 .logo { font-size: 1.3rem; font-weight: bold; }
-.logo__tagline { display: block; font-size: 0.95rem; font-weight: normal; color: var(--muted); }
+.logo__tagline { display: block; font-size: 1.1rem; font-weight: normal; color: var(--muted); }
 .nav__list { display: flex; gap: 22px; }
 .nav__list a:hover { color: var(--pink-dark); }
 
