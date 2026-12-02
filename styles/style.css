@@ -1,9 +1,11 @@
 /* ===== Переменные: палитра сайта ===== */
 :root {
-  --pink: #e8799b;        /* основной розовый (кнопки, акценты) */
+  --pink: #e8799b;        /* декоративный розовый: рамки, акценты (НЕ для текста и не под белый текст) */
+  --pink-dark: #bb4168;   /* тёмный розовый: кнопки с белым текстом, цены, номера шагов (контраст 5,16) */
   --pink-light: #fbe3ea;  /* светло-розовый фон */
   --cream: #fff6e9;       /* кремовый фон секций */
   --brown: #5a3a2e;       /* коричневый текст и подвал */
+  --muted: #7a6a58;       /* второстепенный текст: описания, подписи (контраст 4,87 на кремовом) */
   --font: 'Nunito', Arial, sans-serif; /* основной шрифт; Arial — запасной */
   --header-height: 70px;  /* высота шапки, нужна для отступа якорей */
 }
@@ -46,7 +48,7 @@ img { max-width: 100%; display: block; background: var(--pink-light); } /* фо�
 .btn {
   display: inline-block;
   padding: 12px 26px;
-  background: var(--pink);
+  background: var(--pink-dark);
   color: #fff;
   border-radius: 30px;
   font-weight: bold;
@@ -72,7 +74,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 }
 .logo { font-size: 1.3rem; font-weight: bold; }
 .nav__list { display: flex; gap: 22px; }
-.nav__list a:hover { color: var(--pink); }
+.nav__list a:hover { color: var(--pink-dark); }
 
 /* Бургер скрыт на ПК, показывается в медиазапросе */
 .menu-toggle, .burger { display: none; }
@@ -111,8 +113,8 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 }
 .card img { width: 100%; height: 200px; object-fit: cover; }
 .card__body { padding: 18px; }
-.card__body p { margin-bottom: 10px; }
-.price { font-weight: bold; color: var(--pink); font-size: 1.2rem; }
+.card__body p { margin-bottom: 10px; color: var(--muted); }
+.price { font-weight: bold; color: var(--pink-dark); font-size: 1.2rem; }
 
 /* ===== О мастере ===== */
 .master { display: flex; align-items: center; gap: 40px; }
@@ -140,7 +142,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
   height: 40px;
   margin-bottom: 12px;
   border-radius: 50%;
-  background: var(--pink);
+  background: var(--pink-dark);
   color: #fff;
   font-weight: bold;
 }
@@ -152,7 +154,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
   border-radius: 16px;
   border-left: 5px solid var(--pink);
 }
-.review footer { margin-top: 12px; font-size: 0.9rem; font-style: italic; }
+.review footer { margin-top: 12px; font-size: 0.9rem; font-style: italic; color: var(--muted); }
 
 /* ===== Контакты ===== */
 .contacts { text-align: center; }
@@ -178,7 +180,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 .footer { background: var(--brown); color: var(--cream); padding: 40px 0 20px; }
 .footer__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .footer li { margin-bottom: 6px; }
-.footer a:hover { color: var(--pink); }
+.footer a:hover { color: var(--pink-light); }
 .footer__copy { text-align: center; margin-top: 30px; font-size: 0.9rem; }
 
 /* ===== Адаптивность ===== */
