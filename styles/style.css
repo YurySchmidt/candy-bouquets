@@ -1,0 +1,243 @@
+/* ===== Переменные: палитра «Шоколадный контраст» + розовый акцент ===== */
+:root {
+  --accent: #B4575A;      /* терракотовый акцент: кнопки, цены, номера шагов (белый текст на нём: контраст 4.72 — читается уверенно) */
+  --accent-dark: #4D2814; /* тёмный шоколад: подвал, ховер кнопок (белый текст: контраст 12.89) */
+  --bg: #EFE0CE;          /* тёплый средний беж: hero, секция контактов, плашки фич и отзывов, фон картинок (текст на нём: 12.12) */
+  --surface: #F7EEE1;     /* светлый крем: шапка, чередующиеся секции (текст на нём: 13.76; тона bg/surface различаются в 1.13 раза — мягко, но заметно) */
+  --text: #2E211B;        /* основной текст */
+  --muted: #7A6A58;       /* второстепенный текст: на белом и на --surface (4.61). На --bg НЕ использовать в мелком тексте (4.06) */
+  --rose: #D08C8F;        /* припылённая роза: декоративные рамки и ховеры (НЕ для текста и не под белый текст) */
+  --rose-light: #F6E3E1;  /* светлая роза: рамки полей формы, ховер светлой кнопки, тень карточек */
+  --font: 'Nunito', Arial, sans-serif; /* основной шрифт; Arial - запасной */
+  --header-height: 90px;  /* высота шапки, нужна для отступа якорей */
+}
+
+/* ===== Сброс и базовые стили ===== */
+html {
+  scroll-behavior: smooth;                    /* плавная прокрутка к якорям */
+  scroll-padding-top: var(--header-height);   /* чтобы шапка не закрывала заголовок секции */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; } /* border-box: padding не раздувает ширину */
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  line-height: 1.6;
+  background: #fff;
+}
+
+h1, h2, h3 { line-height: 1.25; }
+h2 { font-size: 2rem; margin-bottom: 30px; text-align: center; }
+h3 { font-size: 1.2rem; margin-bottom: 8px; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; background: var(--bg); } /* фон держит место, пока нет фото */
+
+/* ===== .container: центрирует содержимое ===== */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;   /* auto по бокам = по центру */
+  padding: 0 20px;
+}
+
+/* ===== Секции ===== */
+.section { padding: 60px 0; }
+.section--cream { background: var(--surface); }
+.section--pink { background: var(--bg); }
+
+/* ===== Кнопки ===== */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 30px;
+  font-weight: bold;
+}
+.btn:hover { background: var(--accent-dark); }
+.btn:active { transform: scale(0.97); }  /* эффект нажатия */
+button.btn { border: none; cursor: pointer; font-family: var(--font); font-size: 1rem; }
+.btn--light { background: #fff; color: var(--text); border: 2px solid var(--rose); }
+.btn--light:hover { background: var(--rose-light); }
+.btn--small { padding: 8px 18px; font-size: 0.9rem; align-self: flex-start;}
+
+/* ===== Шапка: светлый крем, hero под ней — на тон темнее ===== */
+.header {
+  background: var(--surface);
+  position: sticky;   /* шапка прилипает к верху при прокрутке */
+  top: 0;
+  z-index: 10;
+}
+.header__inner {
+  display: flex;
+  justify-content: space-between;  /* логотип слева, меню справа */
+  align-items: center;
+  min-height: var(--header-height);
+}
+.logo { font-size: 1.3rem; font-weight: bold; }
+.logo__tagline { display: block; font-size: 1.2rem; font-weight: normal; color: var(--muted); }
+.nav__list { display: flex; gap: 22px; }
+.nav__list a:hover { color: var(--accent); }
+
+/* Бургер скрыт на ПК, показывается в медиазапросе */
+.menu-toggle, .burger { display: none; }
+
+/* ===== Hero: тёплый средний беж — заметно глубже кремовой шапки ===== */
+.hero { background: var(--bg); padding: 50px 0; }
+.hero__inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.hero__text, .hero__img { flex: 1; }  /* две равные колонки */
+.hero__text h1 { font-size: 2.6rem; margin-bottom: 16px; }
+.hero__subtitle { font-size: 1.1rem; margin-bottom: 24px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 14px; }                 /* ряд кнопок */
+.contacts .buttons { justify-content: center; }                         /* в контактах - по центру */
+.hero__img { border-radius: 20px; min-height: 280px; object-fit: cover; }
+
+/* ===== Сетка: 3 колонки ===== */
+.grid { display: grid; gap: 24px; }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }  /* 3 равные колонки */
+
+/* ===== Преимущества: мягкие бежевые плашки на белом ===== */
+.feature {
+  background: var(--bg);
+  padding: 24px;
+  border-radius: 16px;
+}
+
+/* ===== Карточки каталога ===== */
+.card__body h3, .feature h3, .step h3 { min-height: 2.5em; }
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;   /* обрезает углы фото по скруглению */
+  box-shadow: 0 4px 14px rgba(208, 140, 143, 0.35);
+  display: flex;
+  flex-direction: column;
+}
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card__body {
+  padding: 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.card__body p { margin-bottom: 10px; color: var(--muted); }
+.card__body .price { font-weight: bold; color: var(--accent); font-size: 1.2rem; margin-top: auto;}
+
+/* ===== О мастере ===== */
+.master { display: flex; align-items: center; gap: 40px; }
+.master > * { flex: 1; }
+.master h2 { text-align: left; }
+.master p { margin-bottom: 12px; }
+.master__img { border-radius: 50%; max-width: 320px; aspect-ratio: 1 / 1; object-fit: cover; }
+
+/* ===== Шаги ===== */
+.steps {
+  list-style: none;
+  counter-reset: step;   /* заводим счётчик для номеров */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.step { background: #fff; padding: 24px; border-radius: 16px; }
+.step::before {
+  counter-increment: step;
+  content: counter(step);   /* номер шага из счётчика */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: bold;
+}
+
+/* ===== Отзывы ===== */
+.review {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  padding: 24px;
+  border-radius: 16px;
+  border-left: 5px solid var(--rose);
+}
+.review footer { margin-top: auto; padding-top: 12px; font-size: 0.9rem; font-style: italic; color: var(--text); }
+
+/* ===== Контакты ===== */
+.contacts { text-align: center; }
+.contacts p { margin-bottom: 14px; }
+.contacts .buttons { margin: 20px 0; }
+
+/* Форма заявки */
+.order-form { max-width: 500px; margin: 30px auto; text-align: left; }
+.form-group { display: flex; flex-direction: column; margin-bottom: 16px; }
+.form-group label { font-weight: bold; margin-bottom: 4px; }
+.form-group input, .form-group textarea {
+  padding: 10px 12px;
+  border: 2px solid var(--rose-light);
+  border-radius: 10px;
+  font-family: var(--font);
+  font-size: 1rem;
+  color: var(--text);
+}
+.form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--rose); } /* подсветка поля */
+.form-group textarea { resize: vertical; }
+
+/* ===== Подвал ===== */
+.footer { background: var(--accent-dark); color: var(--surface); padding: 40px 0 20px; }
+.footer__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.footer li { margin-bottom: 6px; }
+.footer a:hover { color: var(--bg); }
+.footer__copy { text-align: center; margin-top: 30px; font-size: 0.9rem; }
+
+/* ===== Адаптивность ===== */
+
+/* Планшеты (до 1024px): каталог и отзывы в 2 колонки */
+@media (max-width: 1024px) {
+  .grid--3 { grid-template-columns: repeat(2, 1fr); }
+  .hero__text h1 { font-size: 2.2rem; }
+}
+
+/* Телефоны и малые планшеты (до 768px): всё в одну колонку, бургер-меню */
+@media (max-width: 768px) {
+  .logo { flex: 1; }
+  .card__body h3, .feature h3, .step h3 { min-height: 0; }
+  .header__inner { flex-wrap: wrap; }            /* меню переносится под логотип */
+  .burger {                                      /* три полоски */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    cursor: pointer;
+  }
+  .burger span, .burger::before, .burger::after {
+    content: "";
+    width: 26px;
+    height: 3px;
+    background: var(--text);
+    border-radius: 2px;
+  }
+  .nav { display: none; width: 100%; }           /* меню скрыто, пока чекбокс не отмечен */
+  .menu-toggle:checked ~ .nav { display: block; }
+  .nav__list { flex-direction: column; gap: 0; padding-bottom: 10px; }
+  .nav__list a { display: block; padding: 10px 0; }
+  .hero__inner, .master { flex-direction: column; }
+  .grid--3, .steps, .footer__grid { grid-template-columns: 1fr; }
+  .master h2 { text-align: center; }
+}
+
+/* Маленькие телефоны (до 480px): крупнее кнопки, меньше заголовки */
+@media (max-width: 480px) {
+  h2 { font-size: 1.6rem; }
+  .hero__text h1 { font-size: 1.8rem; }
+  .section { padding: 40px 0; }
+  .buttons .btn { width: 100%; text-align: center; }
+}
