@@ -6,7 +6,7 @@
   --cream: #fff6e9;       /* кремовый фон секций */
   --brown: #5a3a2e;       /* коричневый текст и подвал */
   --muted: #7a6a58;       /* второстепенный текст: описания, подписи (контраст 4,87 на кремовом) */
-  --font: 'Nunito', Arial, sans-serif; /* основной шрифт; Arial — запасной */
+  --font: 'Nunito', Arial, sans-serif; /* основной шрифт; Arial - запасной */
   --header-height: 90px;  /* высота шапки, нужна для отступа якорей */
 }
 
@@ -92,7 +92,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 .hero__text h1 { font-size: 2.6rem; margin-bottom: 16px; }
 .hero__subtitle { font-size: 1.1rem; margin-bottom: 24px; }
 .buttons { display: flex; flex-wrap: wrap; gap: 14px; }                 /* ряд кнопок */
-.contacts .buttons { justify-content: center; }                         /* в контактах — по центру */
+.contacts .buttons { justify-content: center; }                         /* в контактах - по центру */
 .hero__img { border-radius: 20px; min-height: 280px; object-fit: cover; }
 
 /* ===== Сетка: 3 колонки ===== */
