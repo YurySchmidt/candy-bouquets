@@ -213,6 +213,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 
 /* Телефоны и малые планшеты (до 768px): всё в одну колонку, бургер-меню */
 @media (max-width: 768px) {
+  .hero__img { height: 320px; }
   .logo { flex: 1; }
   .card__body h3, .feature h3, .step h3 { min-height: 0; }
   .header__inner { flex-wrap: wrap; }            /* меню переносится под логотип */
