@@ -97,8 +97,9 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 .contacts .buttons { justify-content: center; }                         /* в контактах - по центру */
 
 .hero__img {
-  height: 400px;        /* жёсткая высота: именно её cover'у не хватало */
-  object-fit: cover;    /* теперь честно обрежет лишнее по центру */
+  height: 400px;
+  object-fit: cover;
+  object-position: 50% 20%;   /* сместить кадр вниз: верх показан, низ (руки) уходит */
   border-radius: 20px;
 }
 
