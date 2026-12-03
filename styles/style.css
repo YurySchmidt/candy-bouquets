@@ -97,10 +97,10 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 .contacts .buttons { justify-content: center; }                         /* в контактах - по центру */
 
 .hero__img {
-  height: 400px;
+  height: 340px;              /* меньше по высоте, было 400 */
   object-fit: cover;
-  object-position: 50% 20%;   /* сместить кадр вниз: верх показан, низ (руки) уходит */
-  border-radius: 20px;
+  object-position: 50% 35%;   /* чуть назад от 0%: верх показан, но не упёртся в потолок */
+  border-radius: 20px 20px 90px 90px;  /* скругление снизу прячет руки у краёв */
 }
 
 /* ===== Сетка: 3 колонки ===== */
