@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport нужен, чтобы страница правильно масштабировалась на телефонах -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мастерская Марины: сладкие букеты из конфет, Красногорск</title>
+  <meta name="description" content="Сладкие букеты из конфет ручной работы в Красногорске. Доставка по Подмосковью.">
+  <meta name="keywords" content="сладкие букеты, букеты из конфет, подарок, Красногорск, Подмосковье">
+  <!-- Иконка во вкладке браузера: положите файл в папку images -->
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+  <!-- Шрифт Nunito с Google Fonts: мягкий, подходит для "сладкой" темы -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style2.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА: логотип и навигация ===== -->
+  <header class="header">
+    <div class="container header__inner">
+          
+      <a class="logo" href="#top">Мастерская Марины<span class="logo__tagline" style="display:block">сладкие букеты и подарки из конфет</span></a>
+      <!-- Бургер-меню без JS: скрытый чекбокс + label. Когда чекбокс отмечен,
+           селектор .menu-toggle:checked ~ .nav показывает меню (работает на телефоне) -->
+      <input class="menu-toggle" type="checkbox" id="menu-toggle">
+      <label class="burger" for="menu-toggle" aria-label="Открыть меню"><span></span></label>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#about">О букетах</a></li>
+          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="#how">Как заказать</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a href="index2.html">Розовая версия</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO: главный экран ===== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Сладкие букеты от Марины, Красногорск</h1>
+          <p class="hero__subtitle">Собираем вручную из лучших конфет. Готово за 3–5 дней, доставим по Подмосковью.</p>
+          <div class="buttons">
+            <a class="btn" href="#contacts">Заказать</a>
+            <a class="btn btn--light" href="#catalog">Смотреть работы</a>
+          </div>
+        </div>
+        <!-- Фото-заглушка: положите свой файл в папку images -->
+        <img class="hero__img" src="assets/images/hero.jpg" alt="Сладкий букет из конфет Raffaello и Ferrero Rocher в гофрированной бумаге"> 
+      </div>
+    </section>
+
+    <!-- ===== О БУКЕТАХ: 3 преимущества ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2>Почему выбирают наши букеты</h2>
+        <div class="grid grid--3">
+          <article class="feature">
+            <h3>🎉 Подойдёт на любой праздник</h3>
+            <p>23 Февраля, 8 Марта, свадьба, юбилей. Соберём композицию композицию под повод, для мужчин и женщин любого возраста.</p>
+          </article>
+          <article class="feature">
+            <h3>💰 Подбор под бюджет</h3>
+            <p>От недорогих мини-букетов до премиальных подарочных наборов — вариант найдётся для каждого.</p>
+          </article>
+          <article class="feature">
+            <h3>🎀 Ручная сборка, свежие материалы</h3>
+            <p>Берём только качественные конфеты, гофрированную бумагу, ленты и декор.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КАТАЛОГ: 6 карточек .card ===== -->
+    <section class="section section--cream" id="catalog">
+      <div class="container">
+        <h2>Каталог работ</h2>
+        <div class="grid grid--3">
+
+          <article class="card">
+            <img src="assets/images/bouquet-1.jpg" alt="Мужской букет из Snickers и Mars в гофрированной бумаге">
+            <div class="card__body">
+              <h3>Мужской букет к 23 Февраля</h3>
+              <p>Для брата, папы или коллеги: Snickers, Mars, Bounty.</p>
+              <p class="price">2 500 ₽</p>
+              <a class="btn btn--small" href="#contacts">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/bouquet-2.jpg" alt="Нежный розовый букет из Raffaello к 8 Марта">
+            <div class="card__body">
+              <h3>Нежный букет к 8 Марта</h3>
+              <p>Для мамы, подруги или учителя: Raffaello и розовые ленты.</p>
+              <p class="price">2 200 ₽</p>
+              <a class="btn btn--small" href="#contacts">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/bouquet-3.jpg" alt="Свадебный сладкий набор в белой упаковке">
+            <div class="card__body">
+              <h3>Свадебный сладкий набор</h3>
+              <p>Для молодожёнов и гостей: Ferrero Rocher, белая гофробумага.</p>
+              <p class="price">5 500 ₽</p>
+              <a class="btn btn--small" href="#contacts">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/bouquet-4.jpg" alt="Мини-букет из конфет с атласной лентой">
+            <div class="card__body">
+              <h3>Мини-букет «Спасибо»</h3>
+              <p>Для воспитателя или соседа: небольшой букет из 9 конфет.</p>
+              <p class="price">от 1 200 ₽</p>
+              <a class="btn btn--small" href="#contacts">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/bouquet-5.jpg" alt="Юбилейный букет из Ferrero Rocher и Raffaello">
+            <div class="card__body">
+              <h3>Юбилейный букет</h3>
+              <p>Для юбиляра любого возраста: Ferrero Rocher, Raffaello, декор.</p>
+              <p class="price">3 000 ₽</p>
+              <a class="btn btn--small" href="#contacts">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/bouquet-6.jpg" alt="Большой премиальный подарочный набор из конфет">
+            <div class="card__body">
+              <h3>Премиальный подарочный набор</h3>
+              <p>Для особого случая: большая композиция из лучших конфет.</p>
+              <p class="price">до 5 500 ₽</p>
+              <a class="btn btn--small" href="#contacts">Заказать</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== О МАСТЕРЕ ===== -->
+    <section class="section">
+      <div class="container master">
+        <img class="master__img" src="assets/images/marina.jpg" alt="Марина собирает сладкий букет">
+        <div>
+          <h2>О мастере</h2>
+          <p>Меня зовут Марина, я живу в Красногорске. Три года назад собрала первый букет в подарок подруге, и так увлеклась, что это стало моим делом.</p>
+          <p>Я не делаю «по шаблону»: сначала расспрашиваю, кому подарок, какой повод и бюджет, и только потом подбираю конфеты и оформление.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КАК ЗАКАЗАТЬ: 3 шага ===== -->
+    <section class="section section--cream" id="how">
+      <div class="container">
+        <h2>Как заказать</h2>
+        <ol class="steps">
+          <li class="step"><h3>Выберите букет</h3><p>Посмотрите каталог или опишите свою идею.</p></li>
+          <li class="step"><h3>Напишите в мессенджер</h3><p>Telegram или WhatsApp: обсудим детали и стоимость.</p></li>
+          <li class="step"><h3>Заберите или получите доставку</h3><p>Сборка 3–5 дней. Самовывоз в Красногорске или доставка по Подмосковью.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ОТЗЫВЫ ===== -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2>Отзывы</h2>
+        <div class="grid grid--3">
+          <blockquote class="review">
+            <p>Букет получился даже лучше, чем на фото. Мама была в восторге!</p>
+            <footer>Ольга, заказывала на юбилей мамы</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Заказал папе на 23 Февраля. Собрали быстро, привезли вовремя.</p>
+            <footer>Андрей, подарок на 23 Февраля</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Марина подобрала букет под мой бюджет, и он выглядел дороже, чем стоил. Коллеге очень понравилось.</p>
+            <footer>Елена, подарок коллеге</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="section section--pink" id="contacts">
+      <div class="container contacts">
+        <h2>Контакты</h2>
+        <p>Напишите нам или оставьте заявку. Ответим в течение дня.</p>
+        <div class="buttons">
+          <!-- Заглушки: вставьте реальные ссылки -->
+          <a class="btn" href="#">Telegram</a>
+          <a class="btn" href="#">WhatsApp</a>
+          <a class="btn btn--light" href="tel:+7XXXXXXXXXX">Позвонить: +7 (XXX) XXX-XX-XX</a>
+        </div>
+
+        <!-- Форма заявки: проверка полей средствами HTML5 (required, pattern), без JS.
+             action="#" — заглушка, в реальном проекте здесь адрес обработчика -->
+        <form class="order-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" minlength="2" maxlength="30" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 900 123 45 67"
+                   pattern="\+7[ ]?\(?\d{3}\)?[ ]?\d{3}[ ]?\d{2}[ ]?\d{2}"
+                   title="Формат: +7 900 123 45 67" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Какой букет нужен?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Повод, бюджет, дата"></textarea>
+          </div>
+          <button class="btn" type="submit">Отправить заявку</button>
+        </form>
+        <p>Самовывоз: г. Красногорск, адрес уточняется при заказе.</p>
+        <p>Режим работы: ежедневно, 10:00–20:00.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== ПОДВАЛ: 3 колонки ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h3>Контакты</h3>
+        <p>Telegram, WhatsApp</p>
+        <p><a href="tel:+7XXXXXXXXXX">+7 (XXX) XXX-XX-XX</a></p>
+      </div>
+      <div>
+        <h3>Навигация</h3>
+        <ul>
+          <li><a href="#about">О букетах</a></li>
+          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="#how">Как заказать</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a href="index2.html">Розовая версия</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Режим работы</h3>
+        <p>Ежедневно, 10:00–20:00</p>
+        <p>Красногорск, Подмосковье</p>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Мастерская Марины</p>
+  </footer>
+
+</body>
+</html>
