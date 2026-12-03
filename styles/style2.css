@@ -93,7 +93,12 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 .hero__subtitle { font-size: 1.1rem; margin-bottom: 24px; }
 .buttons { display: flex; flex-wrap: wrap; gap: 14px; }                 /* ряд кнопок */
 .contacts .buttons { justify-content: center; }                         /* в контактах - по центру */
-.hero__img { border-radius: 20px; min-height: 280px; object-fit: cover; }
+
+.hero__img {
+  height: 400px;        /* жёсткая высота: именно её cover'у не хватало */
+  object-fit: cover;    /* теперь честно обрежет лишнее по центру */
+  border-radius: 20px;
+}
 
 /* ===== Сетка: 3 колонки ===== */
 .grid { display: grid; gap: 24px; }
