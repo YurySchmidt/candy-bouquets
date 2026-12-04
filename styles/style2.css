@@ -94,12 +94,7 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 .buttons { display: flex; flex-wrap: wrap; gap: 14px; }                 /* ряд кнопок */
 .contacts .buttons { justify-content: center; }                         /* в контактах - по центру */
 
-.hero__img {
-  height: 300px;              /* компактнее: было 340, до этого 400 */
-  object-fit: cover;
-  object-position: 50% 0%;    /* кадр прижат к верху: крышка видна целиком */
-  border-radius: 20px;        /* скругление одинаковое со всех сторон */
-}
+.hero__img { border-radius: 20px; min-height: 280px; object-fit: cover; }
 
 /* ===== Сетка: 3 колонки ===== */
 .grid { display: grid; gap: 24px; }
@@ -212,7 +207,6 @@ button.btn { border: none; cursor: pointer; font-family: var(--font); font-size:
 
 /* Телефоны и малые планшеты (до 768px): всё в одну колонку, бургер-меню */
 @media (max-width: 768px) {
-  .hero__img { height: 280px; border-radius: 20px; }
   .logo { flex: 1; }
   .card__body h3, .feature h3, .step h3 { min-height: 0; }
   .header__inner { flex-wrap: wrap; }            /* меню переносится под логотип */
